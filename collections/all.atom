@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://zenvyco.in/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://zenvyco.in/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://zenvyco.in/collections/all.atom"/>
+  <title>Zenvyco</title>
+  <updated>2025-10-16T14:21:59+05:30</updated>
+  <author>
+    <name>Zenvyco</name>
+  </author>
+  <entry>
+    <id>https://zenvyco.in/products/10083867820334</id>
+    <published>2025-10-16T14:21:59+05:30</published>
+    <updated>2025-10-16T14:21:59+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://zenvyco.in/products/graphene-4x4-remote-control-drift-stunt-car-4wd-racing"/>
+    <title>GRAPHENE 4X4 Remote Control Drift Stunt Car 4WD Racing</title>
+    <s:type></s:type>
+    <s:vendor>My Store</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0957/2686/2638/files/81_jhEsIV7L._SL1500.jpg?v=1760604697"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>My Store<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2100.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1 class="a-size-base-plus a-text-bold">About this item</h1>
+<ul class="a-unordered-list a-vertical a-spacing-mini">
+<li class="a-spacing-mini"><span class="a-list-item">🚙DURABLE AND FALL RESISTANT DESIGN: Graphene double-sided car is designed with a sturdy structure and fall-resistant material, ensuring a safe and long-lasting experience for children, especially for users like "young boys" who love to play rough</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🏎️HIGH-SPEED DRIFTING AND ABILITY: The car is designed for high-speed drifting and climbing, enabling users to experience the thrill of off-road adventures and test their driving skills</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🚙HIGH QUALITY MATERIAL: The high speed rc racing car is made of high quality material with sturdy and solid structure, which is not easy to be broken when extruded. The body with crash-resistance to protect the internal parts effectively.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🔋RECHARGEABLE &amp; BATTERY-Efficient: The toy is rechargeable, reducing the need for batteries and minimizing environmental impact, perfect for eco-conscious parents like "environmentally aware mothers" who prioritize sustainability</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🚙ADVANCED 2.4 GHZ REMOTE CONTROL TECHNOLOGY: Enjoy smooth, interference-free operation with the 2.4 GHz remote control, offering a responsive range of up to 50 meters. Multiple cars can be used at once without signal interference, making it perfect for group play.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🔌DURABLE, SHOCKPROOF &amp; RECHARGEABLE DESIGN: Built to last, the car’s tough ABS plastic construction can withstand drops and bumps. Its shockproof design ensures durability, while the rechargeable battery offers long-lasting playtime, making it both eco-friendly and cost-effective.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">🚙AGE APPROPRIATE AND SAFE: Designed for children aged 14+ years, this toy is suitable for kids who are just starting to explore the world of remote-controlled vehicles, providing a fun and educational experience.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://zenvyco.in/products/10083867820334</id>
+      <title>Default Title</title>
+      <s:price currency="INR">2100.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://zenvyco.in/products/10083856810286</id>
+    <published>2025-10-16T14:02:28+05:30</published>
+    <updated>2025-10-16T14:02:28+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://zenvyco.in/products/drone-with-dual-4k-camera-for-adults-wifi-fpv-rc-quadcopter-with-battery"/>
+    <title>Drone with Dual 4K Camera for Adults | WiFi FPV RC Quadcopter with BatterY</title>
+    <s:type></s:type>
+    <s:vendor>My Store</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0957/2686/2638/files/61dolKC8sZL._SL1100.jpg?v=1760603498"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>My Store<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1499.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1 class="a-size-base-plus a-text-bold">About this item</h1>
+<ul class="a-unordered-list a-vertical a-spacing-mini">
+<li class="a-spacing-mini"><span class="a-list-item">★【Real-time Image Transmission and HD Photography】This small drone is equipped with an HD 1080P camera to capture stunning photos and videos with high quality and frame rate. The camera angle can be adjusted remotely up to 90 degrees. Combined with the upgraded hover system and optical flow positioning technology, the camera drone is more stable when shooting. Wi-Fi real-time transmission enables quickly sharing happy moments with family and friends.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">★【Highly Stable, Optical Flow Positioning】remote control drone, in contrast to brushed models, boast extended lifespans and lower power consumption. The fan blades can attain higher speeds, and a built-in altitude maintenance system ensures stable hovering at desired heights. Enhanced wind resistance is achieved through optical flow ground detection.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">★【Total Control at Your Fingertops】camera drone are made for beginners, ensuring extended flight times and equipped with safety features such as One-key Takeoff/Landing, Headless Mode, Altitude Hold and Beyond-Range Loss Alert for a worry-free flying experience. With emergency stop, and 360° flip capabilities, 3 speed modes: high/medium/low, the rc drone opens up a seamless adventure experience.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">★【Durable Drones for Adventure Seekers】The package, with a sturdy suitcase for outdoor ease, includes 2*1800mAh batteries, offering an impressive 35-40 min flight. Crafted from robust ABS, our drones assure toughness against impacts. Vivid paint, and accessories like a remote controller with an 328ft (100meter) control range, and spare fan blades make it a top-notch gift choice.</span></li>
+<li class="a-spacing-mini"><span class="a-list-item">★【Beyond-Range and Data Loss Alert】Always stay informed about your drone's location, ensuring a safer and more reliable flying experience whether indoors or outdoors. The beyond-range alert (295-328 ft) empowers users with control boundaries, minimizing the risk of losing the drone. However, it is important to note that in high wind conditions, cautious flying (preferably in second or third speed mode) is advised to prevent drone loss.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://zenvyco.in/products/10083856810286</id>
+      <title>Default Title</title>
+      <s:price currency="INR">1499.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://zenvyco.in/products/10083855728942</id>
+    <published>2025-10-16T13:52:48+05:30</published>
+    <updated>2025-10-16T13:52:48+05:30</updated>
+    <link rel="alternate" type="text/html" href="https://zenvyco.in/products/hot-wheels-mainline-basic-car-assortment"/>
+    <title>Hot Wheels Mainline Basic Car Assortment</title>
+    <s:type></s:type>
+    <s:vendor>My Store</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0957/2686/2638/files/8101FRurXTL._SX522_a23f92cc-6449-468f-8ac0-886423a7f2e4.jpg?v=1760602852"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>My Store<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            667.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Hot Wheels has been challenging the limits since 1968, passionately creating the coolest and craziest toy cars and tracks for non-stop fun. Hot Wheels evolved from a line of 16 die-cast cars into a global lifestyle brand dedicated to fast action and over-the-top, epic stunts. Today, the line provides variety and freshness with 400 new cars every year! The cars are segmented into 30 different Mini Collections. Each Mini Collection includes themed vehicles ranging from muscle cars, sports cars, race cars, trucks, and trending roadsters. HW vehicles are enduring favorites of collectors and racing fans of all ages. Choose your favorite and collect them all or pick and choose from different collections to create your very own! Each sold separately, subject to availability.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://zenvyco.in/products/10083855728942</id>
+      <title>Default Title</title>
+      <s:price currency="INR">667.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
